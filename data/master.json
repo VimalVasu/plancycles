@@ -1,0 +1,73 @@
+{
+  "sections": [
+    {
+      "id": "sec-1",
+      "name": "Grip strength",
+      "payload": {
+        "name": "Grip strength",
+        "entries": [
+          { "date": "2025-08-17", "items": [
+            { "id": "gs-w1-d1", "label": "Max hang attempt (record time)" }
+          ]},
+          { "date": "2025-08-18", "items": [] },
+          { "date": "2025-08-19", "items": [
+            { "id": "gs-w1-d2", "label": "3×40s submax holds, 90s rest" }
+          ]},
+          { "date": "2025-08-20", "items": [] },
+          { "date": "2025-08-21", "items": [
+            { "id": "gs-w1-d3", "label": "1×max hang + 2×50% of max" }
+          ]},
+          { "date": "2025-08-22", "items": [] },
+          { "date": "2025-08-23", "items": [] },
+
+          { "date": "2025-08-24", "items": [
+            { "id": "gs-w2-d1", "label": "Max hang attempt (record time)" }
+          ]},
+          { "date": "2025-08-25", "items": [] },
+          { "date": "2025-08-26", "items": [
+            { "id": "gs-w2-d2", "label": "3×45s submax holds, 90s rest" }
+          ]},
+          { "date": "2025-08-27", "items": [] },
+          { "date": "2025-08-28", "items": [
+            { "id": "gs-w2-d3", "label": "1×max hang + 2×55% of max" }
+          ]},
+          { "date": "2025-08-29", "items": [] },
+          { "date": "2025-08-30", "items": [] },
+
+          { "date": "2025-08-31", "items": [
+            { "id": "gs-w3-d1", "label": "Max hang attempt (record time)" }
+          ]},
+          { "date": "2025-09-01", "items": [] },
+          { "date": "2025-09-02", "items": [
+            { "id": "gs-w3-d2", "label": "3×50s submax holds, 90s rest" }
+          ]},
+          { "date": "2025-09-03", "items": [] },
+          { "date": "2025-09-04", "items": [
+            { "id": "gs-w3-d3", "label": "1×max hang + 2×60% of max" }
+          ]},
+          { "date": "2025-09-05", "items": [] },
+          { "date": "2025-09-06", "items": [] },
+
+          { "date": "2025-09-07", "items": [
+            { "id": "gs-w4-d1", "label": "Max hang attempt (goal: approach 100s)" }
+          ]},
+          { "date": "2025-09-08", "items": [] },
+          { "date": "2025-09-09", "items": [
+            { "id": "gs-w4-d2", "label": "3×55s submax holds, 90s rest" }
+          ]},
+          { "date": "2025-09-10", "items": [] },
+          { "date": "2025-09-11", "items": [
+            { "id": "gs-w4-d3", "label": "1×max hang + 2×65% of max + 1×long hold (70s)" }
+          ]},
+          { "date": "2025-09-12", "items": [] },
+          { "date": "2025-09-13", "items": [
+            { "id": "gs-w4-d4", "label": "Capstone: Full 100s hang attempt" }
+          ]}
+        ]
+      }
+    }
+  ],
+  "meta": {
+    "version": "v3"
+  }
+}

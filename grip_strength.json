@@ -1,0 +1,47 @@
+{
+  "name": "Grip strength",
+  "entries": [
+    { "date": "2025-08-17", "items": [
+      { "id": "gs-w1-d1", "label": "Week 1 Sun – Max hang attempt (record time)" }
+    ]},
+    { "date": "2025-08-19", "items": [
+      { "id": "gs-w1-d2", "label": "3×40s submax holds, 90s rest" }
+    ]},
+    { "date": "2025-08-21", "items": [
+      { "id": "gs-w1-d3", "label": "1×max hang + 2×50% of max" }
+    ]},
+
+    { "date": "2025-08-24", "items": [
+      { "id": "gs-w2-d1", "label": "Week 2 Sun – Max hang attempt (record time)" }
+    ]},
+    { "date": "2025-08-26", "items": [
+      { "id": "gs-w2-d2", "label": "3×45s submax holds, 90s rest" }
+    ]},
+    { "date": "2025-08-28", "items": [
+      { "id": "gs-w2-d3", "label": "1×max hang + 2×55% of max" }
+    ]},
+
+    { "date": "2025-08-31", "items": [
+      { "id": "gs-w3-d1", "label": "Week 3 Sun – Max hang attempt (record time)" }
+    ]},
+    { "date": "2025-09-02", "items": [
+      { "id": "gs-w3-d2", "label": "3×50s submax holds, 90s rest" }
+    ]},
+    { "date": "2025-09-04", "items": [
+      { "id": "gs-w3-d3", "label": "1×max hang + 2×60% of max" }
+    ]},
+
+    { "date": "2025-09-07", "items": [
+      { "id": "gs-w4-d1", "label": "Week 4 Sun – Max hang attempt (goal: approach 100s)" }
+    ]},
+    { "date": "2025-09-09", "items": [
+      { "id": "gs-w4-d2", "label": "3×55s submax holds, 90s rest" }
+    ]},
+    { "date": "2025-09-11", "items": [
+      { "id": "gs-w4-d3", "label": "1×max hang + 2×65% of max + 1×long hold (70s)" }
+    ]},
+    { "date": "2025-09-13", "items": [
+      { "id": "gs-w4-d4", "label": "Optional capstone test: Full 100s hang attempt" }
+    ]}
+  ]
+}

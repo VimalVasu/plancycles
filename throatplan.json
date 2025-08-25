@@ -1,0 +1,96 @@
+{
+    "name": "Post-Vaping Throat Recovery",
+    "entries": [
+      { "date": "2025-08-17", "items": [
+        { "id": "pv-w1-d1", "label": "Start: Drink 2L water, warm ginger-lemon tea x2, honey spoon before bed" }
+      ]},
+      { "date": "2025-08-18", "items": [
+        { "id": "pv-w1-d2", "label": "Saltwater gargle morning + evening, lozenge mid-day, avoid cold/dry air" }
+      ]},
+      { "date": "2025-08-19", "items": [
+        { "id": "pv-w1-d3", "label": "Add humidifier at night, hydration 2.5L total" }
+      ]},
+      { "date": "2025-08-20", "items": [
+        { "id": "pv-w1-d4", "label": "Steam inhalation (10 min), soft foods only, honey before bed" }
+      ]},
+      { "date": "2025-08-21", "items": [
+        { "id": "pv-w1-d5", "label": "Warm tea x2, gargle, lozenge, note throat irritation level" }
+      ]},
+      { "date": "2025-08-22", "items": [
+        { "id": "pv-w1-d6", "label": "Increase Vitamin C intake (citrus/fruit), sleep 8 hrs" }
+      ]},
+      { "date": "2025-08-23", "items": [
+        { "id": "pv-w1-d7", "label": "Weekly check-in: rate sore throat, note triggers avoided" }
+      ]},
+  
+      { "date": "2025-08-24", "items": [
+        { "id": "pv-w2-d1", "label": "Continue hydration 2.5L, add zinc-rich foods (nuts, beans)" }
+      ]},
+      { "date": "2025-08-25", "items": [
+        { "id": "pv-w2-d2", "label": "Saltwater gargle x2, warm herbal tea, lozenge mid-day" }
+      ]},
+      { "date": "2025-08-26", "items": [
+        { "id": "pv-w2-d3", "label": "30 min walk outdoors for lung capacity, avoid polluted areas" }
+      ]},
+      { "date": "2025-08-27", "items": [
+        { "id": "pv-w2-d4", "label": "Steam inhalation + honey, track throat dryness before bed" }
+      ]},
+      { "date": "2025-08-28", "items": [
+        { "id": "pv-w2-d5", "label": "Add leafy greens (antioxidants), hydrate 3L" }
+      ]},
+      { "date": "2025-08-29", "items": [
+        { "id": "pv-w2-d6", "label": "Breathing exercise: deep inhale 4s, hold 4s, exhale 6s x5" }
+      ]},
+      { "date": "2025-08-30", "items": [
+        { "id": "pv-w2-d7", "label": "Weekly check-in: rate throat, sleep quality, hydration consistency" }
+      ]},
+  
+      { "date": "2025-08-31", "items": [
+        { "id": "pv-w3-d1", "label": "Introduce turmeric tea (anti-inflammatory), hydrate 3L" }
+      ]},
+      { "date": "2025-09-01", "items": [
+        { "id": "pv-w3-d2", "label": "Saltwater gargle + honey, lozenge mid-day, fruit-rich breakfast" }
+      ]},
+      { "date": "2025-09-02", "items": [
+        { "id": "pv-w3-d3", "label": "30 min brisk walk, avoid processed foods" }
+      ]},
+      { "date": "2025-09-03", "items": [
+        { "id": "pv-w3-d4", "label": "Steam inhalation, check voice clarity, hydration log" }
+      ]},
+      { "date": "2025-09-04", "items": [
+        { "id": "pv-w3-d5", "label": "Add omega-3 foods (salmon, flax) for mucosa repair" }
+      ]},
+      { "date": "2025-09-05", "items": [
+        { "id": "pv-w3-d6", "label": "Breathing exercise + 8 hr sleep target" }
+      ]},
+      { "date": "2025-09-06", "items": [
+        { "id": "pv-w3-d7", "label": "Weekly check-in: throat comfort score, relapse check (no vaping)" }
+      ]},
+  
+      { "date": "2025-09-07", "items": [
+        { "id": "pv-w4-d1", "label": "Hydrate 3L, turmeric/ginger tea, note throat comfort" }
+      ]},
+      { "date": "2025-09-08", "items": [
+        { "id": "pv-w4-d2", "label": "Saltwater gargle, lozenge, honey at night, track dryness" }
+      ]},
+      { "date": "2025-09-09", "items": [
+        { "id": "pv-w4-d3", "label": "Breathing exercise, add cruciferous veggies (broccoli, kale)" }
+      ]},
+      { "date": "2025-09-10", "items": [
+        { "id": "pv-w4-d4", "label": "Steam inhalation, hydration 3L, reflect on recovery progress" }
+      ]},
+      { "date": "2025-09-11", "items": [
+        { "id": "pv-w4-d5", "label": "Continue omega-3 intake, gentle vocal rest (no yelling)" }
+      ]},
+      { "date": "2025-09-12", "items": [
+        { "id": "pv-w4-d6", "label": "Longer walk/jog 40 min (if throat improved)" }
+      ]},
+      { "date": "2025-09-13", "items": [
+        { "id": "pv-w4-d7", "label": "Final check-in: compare throat condition to Aug 17 baseline" }
+      ]}
+    ],
+    "meta": {
+      "version": "v1"
+    }
+  }
+  
